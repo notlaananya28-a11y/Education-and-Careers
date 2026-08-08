@@ -1,0 +1,14 @@
+[
+  {
+    "id": "persona_001",
+    "name": "Career Returner",
+    "description": "Woman returning to work after a career break",
+    "primary_goal": "Restart professional career",
+    "key_constraints": [
+      "Limited learning time",
+      "Family responsibilities",
+      "Confidence gap",
+      "Budget limitations"
+    ]
+  }
+]
