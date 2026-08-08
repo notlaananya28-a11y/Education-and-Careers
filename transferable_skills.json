@@ -1,0 +1,16 @@
+[
+  {
+    "id": "skill_001",
+    "experience": "Team management",
+    "transferable_skill": "Leadership",
+    "evidence": "Managed a team and delegated responsibilities",
+    "relevance": "High"
+  },
+  {
+    "id": "skill_002",
+    "experience": "Vendor coordination",
+    "transferable_skill": "Stakeholder Management",
+    "evidence": "Coordinated multiple vendors",
+    "relevance": "High"
+  }
+]
