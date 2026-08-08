@@ -1,0 +1,20 @@
+[
+  {
+    "id": "confidence_001",
+    "activity": "List five achievements from previous experience",
+    "time": "15 minutes",
+    "expected_outcome": "Recognize existing strengths"
+  },
+  {
+    "id": "confidence_002",
+    "activity": "Complete a small practical skill exercise",
+    "time": "30 minutes",
+    "expected_outcome": "Build learning confidence"
+  },
+  {
+    "id": "confidence_003",
+    "activity": "Practice a career-break interview answer",
+    "time": "20 minutes",
+    "expected_outcome": "Improve interview confidence"
+  }
+]
