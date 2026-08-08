@@ -1,0 +1,23 @@
+[
+  {
+    "id": "action_001",
+    "action": "Update LinkedIn profile",
+    "estimated_time": "15 minutes",
+    "priority": "High",
+    "outcome": "Create a professional online presence"
+  },
+  {
+    "id": "action_002",
+    "action": "Contact a former colleague",
+    "estimated_time": "20 minutes",
+    "priority": "High",
+    "outcome": "Restart professional networking"
+  },
+  {
+    "id": "action_003",
+    "action": "Complete one portfolio task",
+    "estimated_time": "60 minutes",
+    "priority": "High",
+    "outcome": "Create evidence of current skills"
+  }
+]
