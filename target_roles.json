@@ -1,0 +1,19 @@
+[
+  {
+    "id": "role_001",
+    "title": "Project Coordinator",
+    "fit_score": 91,
+    "required_skills": [
+      "Project coordination",
+      "Communication",
+      "Planning",
+      "Stakeholder management",
+      "Project management tools"
+    ],
+    "suitable_for": [
+      "Operations professionals",
+      "Career returners",
+      "Professionals with coordination experience"
+    ]
+  }
+]
